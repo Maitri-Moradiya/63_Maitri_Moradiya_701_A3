@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>React CDN Demo</title>
+ 
+    <script
+      crossorigin
+      src="https://unpkg.com/react@18/umd/react.development.js"
+    ></script>
+    <script
+      crossorigin
+      src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"
+    ></script>
+ 
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <script type="text/babel">
+      // Component 1: Header
+      function Header() {
+        return (
+          <header style={{ backgroundColor: "#2196f3", color: "white", padding: "10px" }}>
+            <h1>Welcome to React CDN Example</h1>
+          </header>
+        );
+      }
+
+      // Component 2: Footer
+      function Footer() {
+        return (
+          <footer style={{ backgroundColor: "#f1f1f1", padding: "10px", marginTop: "20px" }}>
+            <p>© 2025 My React CDN App</p>
+          </footer>
+        );
+      }
+
+      function App() {
+        return (
+          <div style={{ textAlign: "center", fontFamily: "Arial" }}>
+            <Header />
+            <p>This is a simple React app loaded via CDN.</p>
+            <Footer />
+          </div>
+        );
+      }
+
+      const root = ReactDOM.createRoot(document.getElementById("root"));
+      root.render(<App />);
+    </script>
+  </body>
+</html>
